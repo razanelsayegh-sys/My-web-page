@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <title>HTML 2 - Base</title>
+        <link rel="stylesheet" href="styles.css" />
+        <script src="script.js"></script>
+        <style>
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&family=Jaro:opsz@6..72&family=Permanent+Marker&family=Sofia&family=Special+Elite&display=swap');
+</style> 
+  </head>
+    <body class= "page2">
+        <h1 class= 'Piscine'>NATATION</h1>
+        <h3>C'est quoi?</h3>
+        <p> La natation est un sport olympique pratiquer partout dans le monde. 
+        Ce sport est composé de quatre types de nage différents.
+        C'est une activité à faible impact qui est faite pour tout age. 
+        De plus, ce sport permet de travailler plusieurs 
+    <a href="https://www.superprof.fr/blog/effets-nage-muscles/#:~:text=La%20brasse%20permet%20de%20travailler,delto%C3%AFdes%2C%20les%20abdominaux%2C%20etc.">
+        différents muscles.</a>
+        Il y a plusieurs bienfaits à la natation, soit physique ou phychologique. </p>
+       
+        <img class="Start" src="Start.JPG">
+        <h4> Bienfaits de la natation</h4>
+       <ol>
+         <li> C'est un entrainement cardiovasculaire</li>
+         <li>Améliore le physique</li>
+         <li>Activité accesible</li>
+         <li>Meilleure santé globale</li>
+        </ol>
+       <img class="Nage" src="Nage.JPG">
+        <h4> Types de nages 🏊🏽‍♀️</h4>
+        <ol>
+         <li>Crawl</li>
+         <li>Dos</li>
+         <li>Brasse</li>
+         <li>Fly</li>
+        </ol>
+        <h3>Les athlètes</h3>
+        <p> Plusieurs athlètes sont connus dans ce sport, comme Micheal Phillips d'origine américainne.
+            Il y a aussi Katerine Savard et <a href="https://olympics.com/en/athletes/summer-mcintosh">Summer Mclntosh</a> 
+            des athlètes canadienne qui ont gagniées de nombreuse médailles.
+        </p>
+        <h3>Aller à <a href='index.html'> Razan Elsaygh</a></h3>
+        
+    </body>
+</html> 

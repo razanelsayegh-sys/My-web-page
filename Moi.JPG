@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <title>HTML 2 - Base</title>
+        <link rel="stylesheet" href="styles.css" />
+        <script src="script.js"></script>
+        <style>
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&family=Jaro:opsz@6..72&family=Permanent+Marker&family=Sofia&family=Special+Elite&display=swap');
+</style> 
+    </head>
+    <body id="index">
+        <p><button onclick="Changecouleur()"> Couleur Foncé</button></p>
+        <p><button onclick="Changecouleur2()"> Couleur Clair</button></p>
+        <h1> Razan Elsaygh</h1>
+        <img class="Moi" src="Moi.JPG">
+        <h3>&diams; Qui suis-je?</h3> 
+        <p> Je suis d'origine égyptienne et j'ai immigré ici en 2016.
+        Je suis venu au Canada avec mes parents et ma petite soeur.
+        
+        </p>
+        <h4> Mes Passions</h4>
+        <ol>
+          <li>Natation 🏊🏽‍♀️</li>
+         <li> Dessiner 🎨</li>
+         <li>Jouer au Basketball avec ma soeur 🏀</li>
+         <li>Voyager 🧳</li>
+        </ol>
+         <h3>Aller sur <a href='Page%202.html'> Natation </a></h3>
+        <h3>&loz; Mes Études</h3>
+        <p>L'années derniére était ma première année au CÉGÉP de Saint-Jean-sur-Richelieu.
+        Je fais un double dec en science humaine profil histoire et en Arts Visuels.
+        </p>
+        <h4>&loz; Voici quelques cours </h4>
+        <table>
+        <tr>  
+          <th>Scicence Humaine</th> 
+          <th>Arts Visuels</th>
+        </tr>
+        <tr>
+            <td>Histoire des É-U</td>
+            <td>Photographie</td>
+        </tr>
+        <tr>
+            <td>Actualité et Politique</td>
+            <td>Sculpture</td>
+        </tr>
+        <tr>
+            <td>Économie</td>
+            <td>Dessin de perspective</td>
+        </tr>
+        
+        </table>
+
+        
+        <h3>&clubs; Travail</h3>
+        <p>Le graphic design serait mon future travail, que j'aimerais faire. 
+            Actuellement, je ne travail pas puisque je veux me concentrer sur mes études. </p>
+    </body>
+</html> 
